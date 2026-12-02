@@ -38,6 +38,7 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;   // 외부 요청은 손대지 않음
+  if (url.pathname.includes('/photos/')) return;     // 사진첩 앱은 자체 SW가 담당
 
   // 화면 이동: 네트워크 우선(업데이트 반영) → 실패하면 캐시된 셸
   if (req.mode === 'navigate') {

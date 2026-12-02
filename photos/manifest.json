@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "날짜별 사진첩",
+  "short_name": "날짜사진첩",
+  "description": "사진을 찍으면 찍은 날짜별로 자동 정리해 주는 사진첩",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0D12",
+  "theme_color": "#0B0D12",
+  "categories": ["photo", "lifestyle"],
+  "icons": [
+    { "src": "../icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "../icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "../icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
